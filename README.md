@@ -41,11 +41,3 @@ npm run lint
   and under reduced motion, and the native cursor stays if the script fails.
 - **No JavaScript.** The panels are links to the same content rendered as
   ordinary page sections, so everything stays reachable.
-
-## Before publishing
-
-- **Résumé:** `public/Adarsh-Kessani-Resume.pdf` is a copy of `../career/A_Kessani_resume.pdf`
-  (it includes your phone number). To update it, replace that file; to change
-  the name or remove the links, edit `site.resume` in `src/content/site.ts`.
-- **Headshot:** `public/headshot.jpg` is a crop of `../career/headshot.jpeg`.
-  Replace or remove it via `site.headshot`.
