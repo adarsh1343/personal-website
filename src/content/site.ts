@@ -10,7 +10,7 @@ export const site = {
   location: "Tampa, FL",
   description:
     "Adarsh Kessani is a software developer and Information Technology student at the University of South Florida, building cloud infrastructure, data pipelines and automation.",
-  email: "mohit123nandlal@gmail.com",
+  email: "kessaniadarsh@gmail.com",
   /**
    * Set to a path under public/ (e.g. "/resume.pdf") once the file is added.
    * While it's null, no résumé link is shown anywhere.
