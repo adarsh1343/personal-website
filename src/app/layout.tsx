@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { site } from "@/content/site";
 import { Providers } from "@/components/providers";
 import { Backdrop } from "@/components/layout/backdrop";
@@ -55,6 +56,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to content
         </a>
         <Providers>{children}</Providers>
+        {/* Real-visitor performance (Core Web Vitals), reported to Vercel. Inert outside Vercel. */}
+        <SpeedInsights />
       </body>
     </html>
   );
